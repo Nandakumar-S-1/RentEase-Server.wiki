@@ -27,3 +27,18 @@ RentEase is a modern property rental platform built with focus on reliability, s
 - **Auth:** JWT, Bcrypt, OTP (Email/Phone), Google OAuth
 - **Validation:** Zod (presumably, let me check)
 - **DI:** tsyringe
+
+
+# Navigation
+
+- [[Home]]
+- [[Architecture]]
+- [[Authentication]]
+- [[Workflows]]
+
+---
+
+- **Project Core**
+  - [Server GitHub](https://github.com/your-username/RentEase-Server)
+  - [Client GitHub](https://github.com/your-username/RentEase-Client)
+
